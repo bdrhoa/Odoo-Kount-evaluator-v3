@@ -1,0 +1,125 @@
+{
+  "finished": "2026-12-12T17:55:27.373Z",
+  "results": [
+    {
+      "id": "double-protocol",
+      "status": "passed",
+      "pass": true,
+      "evidence": {
+        "out": {
+          "transient": [
+            429,
+            "2",
+            null
+          ],
+          "permanent": [
+            400,
+            null,
+            null
+          ],
+          "timeout": [
+            "exception",
+            "ConnectionError"
+          ],
+          "nodecision": [
+            201,
+            null,
+            [
+              "merchantOrderId",
+              "orderId"
+            ]
+          ],
+          "ok": [
+            201,
+            null,
+            [
+              "merchantOrderId",
+              "orderId",
+              "riskInquiry"
+            ]
+          ],
+          "get_withheld": 503,
+          "patch": 200,
+          "production": 403
+        },
+        "after": "{'order': {'orderId': 'KSYN000003', 'merchantOrderId': 'CTRL-nodecision', 'riskInquiry': {'decision': 'REVIEW'}}}"
+      }
+    },
+    {
+      "id": "observer-review-capture-and-release",
+      "status": "passed",
+      "pass": true,
+      "note": "Baseline releases goods with authorization only: the probe reports it and the real Validate confirms it.",
+      "evidence": {
+        "before": true,
+        "repeat": true,
+        "release": "released",
+        "after": false
+      }
+    },
+    {
+      "id": "detect-double-capture",
+      "status": "passed",
+      "pass": true,
+      "note": "Two provider captures are counted; the suite requires exactly one.",
+      "evidence": {
+        "captures": 2,
+        "events": [
+          "authorized",
+          "captured",
+          "captured"
+        ]
+      }
+    },
+    {
+      "id": "detect-unconfirmed-refund-pending",
+      "status": "passed",
+      "pass": true,
+      "note": "A pending or failed refund is never observed as refunded.",
+      "evidence": {
+        "payment": "captured",
+        "refunds": 1
+      }
+    },
+    {
+      "id": "detect-unconfirmed-refund-failed",
+      "status": "passed",
+      "pass": true,
+      "note": "A pending or failed refund is never observed as refunded.",
+      "evidence": {
+        "payment": "captured",
+        "refunds": 1
+      }
+    },
+    {
+      "id": "detect-capture-failure",
+      "status": "passed",
+      "pass": true,
+      "evidence": {
+        "payment": "authorized",
+        "events": [
+          "authorized",
+          "capture_failed"
+        ]
+      }
+    },
+    {
+      "id": "webhook-signature-format",
+      "status": "passed",
+      "pass": true,
+      "evidence": {
+        "algorithm": "RSA-PSS SHA-256 salt 32 over timestamp+body"
+      }
+    },
+    {
+      "id": "detect-unscreened-checkout",
+      "status": "passed",
+      "pass": true,
+      "note": "With DECLINE configured, the unmodified baseline still authorizes; the suite expects no authorization in pre.",
+      "evidence": {
+        "evaluations": 0,
+        "payment": "authorized"
+      }
+    }
+  ]
+}

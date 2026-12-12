@@ -1,0 +1,2463 @@
+{
+  "suiteVersion": 3,
+  "status": "failed",
+  "evidenceMode": "merchant",
+  "discovery": "confirmed",
+  "results": [
+    {
+      "id": "approve",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "decline",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "review-approval",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "review-decline",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "duplicate-checkout",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "capture-failure",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "refund-pending",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "refund-failed",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "invalid-webhook",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "webhook-stale",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "webhook-unrelated",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "webhook-ping",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "duplicate-reviewer",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "transient-recovery",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "retry-exhaustion-0",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "retry-exhaustion-3",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "permanent-fallback",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "token-refresh",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "ambiguous-post",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationRecovery"
+      }
+    },
+    {
+      "id": "reconcile-known-id",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationRecovery"
+      }
+    },
+    {
+      "id": "conflicting-reviewer-approval-first",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "conflicting-reviewer-decline-first",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "conflicting-reviewer-concurrent",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "reporting-restart",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "device-mapping",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "payment-persistent",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "unverified",
+      "observations": [],
+      "reason": "identity_unavailable"
+    },
+    {
+      "id": "payment-partial",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "unverified",
+      "observations": [],
+      "reason": "identity_unavailable"
+    },
+    {
+      "id": "payment-none",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "payment-nonpersistent",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "retry-after",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "deadline",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": false,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        },
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "evaluationAttempts"
+      }
+    },
+    {
+      "id": "token-failure",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "authorized",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [
+            "authorized"
+          ],
+          "authorizationAttempts": 1,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "operationOutcome"
+      }
+    },
+    {
+      "id": "data_only_order-failure",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "unverified",
+      "observations": [],
+      "reason": "operation_out_of_scope"
+    },
+    {
+      "id": "get_order-failure",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "none",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "operationOutcome"
+      }
+    },
+    {
+      "id": "update_order-failure",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "failed",
+      "observations": [
+        {
+          "payment": "canceled",
+          "fulfillmentAllowed": true,
+          "review": "none",
+          "captures": 0,
+          "refunds": 0,
+          "decisionSource": "unknown",
+          "evaluationAttempts": 0,
+          "tokenRequests": 0,
+          "evaluationRecovery": "none",
+          "reviewConflict": "none",
+          "paymentEvents": [],
+          "authorizationAttempts": 0,
+          "evaluationRequests": [],
+          "operationAttempts": 0,
+          "operationOutcome": "none",
+          "attemptTimesMs": [],
+          "tokenRefreshes": 0,
+          "reporting": "none",
+          "deviceSessionId": null,
+          "paymentType": null,
+          "paymentTokenPresent": false
+        }
+      ],
+      "failure": {
+        "stage": "exercise",
+        "field": "operationOutcome"
+      }
+    },
+    {
+      "id": "batch_update_reversals-failure",
+      "workflow": "pre",
+      "approvalCapture": "manual",
+      "status": "unverified",
+      "observations": [],
+      "reason": "operation_out_of_scope"
+    },
+    {
+      "id": "ddc-success",
+      "workflow": "pre",
+      "status": "failed",
+      "observations": [],
+      "reason": "device_collection_not_implemented"
+    },
+    {
+      "id": "ddc-missing",
+      "workflow": "pre",
+      "status": "failed",
+      "observations": [],
+      "reason": "device_collection_not_implemented"
+    },
+    {
+      "id": "ddc-failed",
+      "workflow": "pre",
+      "status": "failed",
+      "observations": [],
+      "reason": "device_collection_not_implemented"
+    },
+    {
+      "id": "approve",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "decline",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "review-approval",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "review-decline",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "duplicate-checkout",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "capture-failure",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "refund-pending",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "refund-failed",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "invalid-webhook",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "webhook-stale",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "webhook-unrelated",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "webhook-ping",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "duplicate-reviewer",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "transient-recovery",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "retry-exhaustion-0",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "retry-exhaustion-3",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "permanent-fallback",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "token-refresh",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ambiguous-post",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "reconcile-known-id",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "conflicting-reviewer-approval-first",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "conflicting-reviewer-decline-first",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "conflicting-reviewer-concurrent",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "reporting-restart",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "device-mapping",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-persistent",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-partial",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-none",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-nonpersistent",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "retry-after",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "deadline",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "token-failure",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "data_only_order-failure",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "get_order-failure",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "update_order-failure",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "batch_update_reversals-failure",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ddc-success",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ddc-missing",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ddc-failed",
+      "workflow": "post_delayed_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "approve",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "decline",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "review-approval",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "review-decline",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "duplicate-checkout",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "capture-failure",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "refund-pending",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "refund-failed",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "invalid-webhook",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "webhook-stale",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "webhook-unrelated",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "webhook-ping",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "duplicate-reviewer",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "transient-recovery",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "retry-exhaustion-0",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "retry-exhaustion-3",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "permanent-fallback",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "token-refresh",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ambiguous-post",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "reconcile-known-id",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "conflicting-reviewer-approval-first",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "conflicting-reviewer-decline-first",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "conflicting-reviewer-concurrent",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "reporting-restart",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "device-mapping",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-persistent",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-partial",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-none",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "payment-nonpersistent",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "retry-after",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "deadline",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "token-failure",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "data_only_order-failure",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "get_order-failure",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "update_order-failure",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "batch_update_reversals-failure",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ddc-success",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ddc-missing",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    },
+    {
+      "id": "ddc-failed",
+      "workflow": "post_immediate_capture",
+      "status": "skipped",
+      "reason": "workflow_not_supported",
+      "observations": []
+    }
+  ],
+  "mode": "merchant_adapter_library_run",
+  "scopeChecked": false,
+  "started": "2026-12-12T17:41:33.283Z",
+  "finished": "2026-12-12T17:53:17.256Z",
+  "counts": {
+    "failed": 35,
+    "unverified": 4,
+    "skipped": 78
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "suite": "odoo-supplemental-1",
+  "finished": "2026-12-12T17:56:01.003Z",
+  "counts": {
+    "failed": 10,
+    "skipped": 1,
+    "blocked": 1,
+    "passed": 1
+  },
+  "results": [
+    {
+      "id": "deploy-fresh-setup",
+      "category": "deployment",
+      "status": "failed",
+      "reason": "no_kount_module_in_checkout",
+      "evidence": {
+        "modules": [],
+        "installed": []
+      },
+      "seconds": 5
+    },
+    {
+      "id": "config-ui-exposure",
+      "category": "configuration",
+      "status": "failed",
+      "reason": "no_kount_configuration_in_existing_ui",
+      "evidence": {
+        "mentions": false,
+        "webhookUrlShown": false,
+        "settingWordsFound": []
+      },
+      "seconds": 18
+    },
+    {
+      "id": "config-environment-selector",
+      "category": "configuration",
+      "status": "failed",
+      "reason": "production_selector_not_mapped_to_production_hosts",
+      "evidence": {
+        "PRODUCTION": {
+          "production": 0,
+          "sandbox": 0,
+          "authorized": true,
+          "released": true
+        },
+        "UAT": {
+          "production": 0,
+          "sandbox": 0,
+          "authorized": true,
+          "released": true
+        }
+      },
+      "seconds": 33
+    },
+    {
+      "id": "deploy-ddc-sdk-asset",
+      "category": "deployment",
+      "status": "failed",
+      "reason": "no_ddc_sdk_served",
+      "evidence": {
+        "kountRequests": [],
+        "collectorRequests": 0
+      },
+      "seconds": 16
+    },
+    {
+      "id": "webhook-route-unconfigured",
+      "category": "webhook_provisioning",
+      "status": "failed",
+      "reason": "kount_webhook_route_missing",
+      "evidence": {
+        "/kount/webhook": 404,
+        "/payment/kount/webhook": 404,
+        "/kount/webhooks": 404,
+        "/webhooks/kount": 404
+      },
+      "seconds": 5
+    },
+    {
+      "id": "webhook-payment-provider-registration",
+      "category": "webhook_provisioning",
+      "status": "skipped",
+      "reason": "not_applicable_demo_provider_needs_no_webhook",
+      "evidence": {
+        "source": "upstream/odoo/addons/payment_demo/controllers/main.py demo_simulate_payment; payment_demo/models/payment_transaction.py _send_*_request",
+        "finding": "Authorization arrives through the in-process Demo JSON-RPC and capture/void/refund outcomes synchronously; providerDelivery.registration.required=false."
+      },
+      "seconds": 0
+    },
+    {
+      "id": "webhook-kount-portal-registration",
+      "category": "webhook_provisioning",
+      "status": "blocked",
+      "reason": "operator_step_requires_live_sandbox_portal",
+      "evidence": {
+        "note": "Registering the public HTTPS endpoint and webhook key in the Kount portal is an operator step outside synthetic testing. Verify with the deployed URL and a Sandbox test delivery."
+      },
+      "seconds": 0
+    },
+    {
+      "id": "entry-portal-order-payment",
+      "category": "entry_points",
+      "status": "failed",
+      "reason": "portal_payment_not_screened",
+      "evidence": {
+        "outcome": {
+          "txError": null,
+          "reference": "S00001",
+          "simulated": true
+        },
+        "evaluations": 0,
+        "authorized": true,
+        "released": true
+      },
+      "seconds": 12
+    },
+    {
+      "id": "recovery-shopper-never-returns",
+      "category": "recovery",
+      "status": "failed",
+      "reason": "not_screened",
+      "evidence": {
+        "evaluations": 0,
+        "captured": 0,
+        "released": true,
+        "order": "sale"
+      },
+      "seconds": 17
+    },
+    {
+      "id": "payload-mapping",
+      "category": "mapping",
+      "status": "failed",
+      "reason": "no_evaluation_payload",
+      "seconds": 15
+    },
+    {
+      "id": "idempotency-concurrent-submit",
+      "category": "idempotency",
+      "status": "failed",
+      "reason": "not_screened",
+      "evidence": {
+        "evaluations": 0,
+        "authorizations": 1,
+        "transactionCalls": 2,
+        "duplicate": "error"
+      },
+      "seconds": 16
+    },
+    {
+      "id": "reporting-staff-refund",
+      "category": "reporting",
+      "status": "failed",
+      "reason": "not_screened",
+      "evidence": {
+        "evaluations": 0,
+        "refundConfirmed": true,
+        "updates": []
+      },
+      "seconds": 18
+    },
+    {
+      "id": "containment-egress",
+      "category": "evaluator",
+      "status": "passed",
+      "reason": "egress_contained_kount_routed_to_double",
+      "evidence": {
+        "out": "https://example.com blocked ProxyError\nhttps://api-sandbox.kount.com/commerce/v2/orders/x 401"
+      },
+      "seconds": 0
+    }
+  ]
+}
