@@ -1,0 +1,47 @@
+{
+  "profileVersion": 3,
+  "discovery": "confirmed",
+  "workflows": [
+    {
+      "workflow": "post_delayed_capture",
+      "approvalCapture": "manual",
+      "evidence": {
+        "checkout": {
+          "path": "upstream/odoo/addons/website_sale/controllers/main.py",
+          "locator": "WebsiteSale.shop_payment (/shop/payment, line 1617) -> payment/controllers/../website_sale/controllers/payment.py shop_payment_transaction",
+          "finding": "Storefront checkout ends at /shop/payment; Pay now posts to /shop/payment/transaction/<order_id> (website_sale/controllers/payment.py:25), which locks the order, creates a draft payment.transaction and returns processing values before any authorization. Other online-payment entry points: /my/orders/<id>/transaction (sale/controllers/portal.py:448) and /payment/transaction for /payment/pay links (payment/controllers/portal.py:258). Express checkout and tokens are disabled by scripts/seed.py:37."
+        },
+        "authorization": {
+          "path": "upstream/odoo/addons/payment_demo/controllers/main.py",
+          "locator": "PaymentDemoController.demo_simulate_payment; payment_demo/models/payment_transaction.py _apply_updates",
+          "finding": "Alternative: evaluate after Demo authorization (state authorized, from _apply_updates) and before staff capture; the authorization result is known server-side in the simulate_payment request and in post-processing."
+        },
+        "capture": {
+          "path": "upstream/odoo/addons/payment/models/payment_transaction.py",
+          "locator": "action_capture (line 266) / _capture (line 591) / payment_demo _send_capture_request",
+          "finding": "Capture is deferred and manual: staff use Capture on the transaction (partial-capture wizard, support_manual_capture='partial'). Capture creates a child transaction processed synchronously by Demo. Nothing in the baseline captures automatically."
+        },
+        "orderState": {
+          "path": "upstream/odoo/addons/sale/models/payment_transaction.py",
+          "locator": "_post_process (line 40) / _check_amount_and_confirm_order (line 108)",
+          "finding": "The quotation is confirmed (state sale) during post-processing of an authorized transaction, triggered by /payment/status/poll (payment/controllers/post_processing.py:42) or the 10-minute cron_post_process_payment_tx. No fraud state exists in the baseline."
+        },
+        "webhooks": {
+          "path": "upstream/odoo/addons/payment_demo/controllers/main.py",
+          "locator": "demo_simulate_payment (auth=public JSON-RPC); action_demo_set_done/_canceled",
+          "finding": "No payment-provider webhook exists or is needed: the server learns authorization from the in-process Demo JSON-RPC and capture/void/refund outcomes synchronously from _send_*_request. The baseline has no Kount webhook route; a REVIEW reviewer-decision webhook must be added and provisioned in the Kount portal (operator step)."
+        },
+        "fulfillment": {
+          "path": "upstream/odoo/addons/sale_stock/models/sale_order.py",
+          "locator": "_action_confirm (line 219) -> stock/models/stock_picking.py button_validate (line 1450)",
+          "finding": "Order confirmation launches stock rules and creates an assigned outgoing picking; staff release goods with Validate (button_validate). Baseline releases with authorization only, before capture. The hold must be enforced at button_validate (or by withholding confirmation/picking)."
+        },
+        "deviceCollectionEntry": {
+          "path": "upstream/odoo/addons/website_sale/views/templates.xml",
+          "locator": "template website_sale.payment (line 3720); payment/static/src/interactions/payment_form.js _prepareTransactionRouteParams (line 450)",
+          "finding": "Earliest eligible DDC entry is the /shop/payment page render (or earlier checkout steps); the earliest server handoff is the transaction-route RPC params built in _prepareTransactionRouteParams, before /shop/payment/transaction creates the attempt. No DDC exists in the baseline."
+        }
+      }
+    }
+  ]
+}

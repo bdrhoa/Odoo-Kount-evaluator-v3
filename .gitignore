@@ -1,0 +1,5 @@
+work/
+node_modules/
+reports/runs/
+*.pyc
+__pycache__/

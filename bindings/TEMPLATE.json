@@ -1,0 +1,35 @@
+{
+  "bindingVersion": 1,
+  "reviewedCandidate": "<full candidate commit reviewed by the operator>",
+  "modules": ["<odoo module names added by the candidate; omit to auto-detect addons/*/__manifest__.py>"],
+  "env": { "<EXTRA_SETTING>": "<synthetic value required by the candidate>" },
+  "settingNames": {
+    "maxRetries": "KOUNT_MAX_RETRIES",
+    "fallback": "KOUNT_FALLBACK_DECISION",
+    "deadlineMs": "<candidate's total-deadline setting, or null if none>",
+    "webhookPublicKey": "KOUNT_WEBHOOK_PUBLIC_KEY"
+  },
+  "webhook": { "path": "/<candidate webhook route>", "eventType": "Order.StatusChange" },
+  "state": {
+    "model": "<model holding the candidate's Kount record>",
+    "orderField": "<many2one to sale.order>",
+    "fields": {
+      "review": "<field>", "decisionSource": "<field>", "evaluationRecovery": "<field>",
+      "reviewConflict": "<field>", "kountOrderId": "<field>"
+    },
+    "values": {
+      "review": { "<raw value>": "none|open|approved|declined" },
+      "decisionSource": { "<raw value>": "kount|fallback|unknown" },
+      "evaluationRecovery": { "<raw value>": "none|unknown_escalated|unknown_known_id|reconciled_by_id" },
+      "reviewConflict": { "<raw value>": "none|recorded|both_verified_and_escalated" }
+    }
+  },
+  "ddc": {
+    "handoff": { "rpcParam": "<transaction-route JSON-RPC param carrying the device session id>" },
+    "browserIdExpression": "<JS expression evaluated on /shop/payment that returns the client's session id>"
+  },
+  "operations": {
+    "data_only_order": { "model": "<model>", "method": "<public method>", "args": [] },
+    "batch_update_reversals": { "model": "<model>", "method": "<public method>", "args": [] }
+  }
+}

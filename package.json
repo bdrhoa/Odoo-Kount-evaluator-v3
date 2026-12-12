@@ -1,0 +1,7 @@
+{
+  "name": "odoo-kount-evaluator-v3",
+  "private": true,
+  "type": "module",
+  "description": "Independent evaluator for a Kount integration into the Alder Office Supply Odoo store",
+  "dependencies": { "playwright": "1.66.0" }
+}
